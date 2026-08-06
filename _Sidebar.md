@@ -22,6 +22,7 @@
   - [[Performance: the ratchet and the map|Design-performance]]
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
   - [[A project as a game's asset set|Design-project-assets]]
+  - [[Scoped resources — palettes, references and everything else shared|Design-scoped-resources]]
   - [[Design: pose-assisted frame-by-frame animation (rigid bones + AI gap filling)|Design-skeleton]]
   - [[Reading the subject before drawing on it|Design-subject-reading]]
   - [[Pillar 3 — reusable assets, as live symbols|Design-symbols]]
