@@ -134,6 +134,59 @@ under that folder paints from it. A project that has never shared anything keeps
 offering every palette to every document, so nothing changes until you say so —
 and taking the last one back returns you to exactly that.
 
+#### Everything a folder can decide
+
+A palette is one of six, and they all work the same way: right-click the folder,
+pick the thing, and everything underneath it — at any depth — gets it.
+
+| Right-click a folder | What it decides |
+| --- | --- |
+| **Share a palette here** | What everything under it paints from |
+| **Share a gradient here** | Which gradients it can reach |
+| **Share a symbol here** | Narrows which symbols are offered under it — see below, because this one takes away rather than adds |
+| **Share guides here** | Guides drawings under it can pull in — a character height guide is this and nothing else |
+| **New documents start from** | The template a new drawing made here begins as |
+| **Export this as** | Its export settings, *and* where one file ends — see below |
+
+The first three **add up**: share two palettes and the folder offers both. The last
+two **replace**, because a drawing starts from one template and exports one way,
+and offering two would be offering a choice nobody made.
+
+**References work the other way round.** Right-click the *drawing* and pick **Use
+this as reference** — for everything filed alongside it, or for the whole project.
+You pick the drawing because the drawing is the thing you are looking at; a list of
+every document in the project hung off a folder would be hundreds of entries deep
+and the one you want is the row already under your pointer.
+
+**To see what a folder decides**, right-click it: **Stop sharing** lists exactly
+what that folder declares — not what it inherits from above — and clicking one
+takes it back. **Reach** lists the same things and toggles each between *this
+folder and everything under it* and *the whole project*, which is what an
+environment layout that backgrounds and characters both work from needs.
+
+**Symbols are the one that narrows.** Everything else on that list starts as
+*nothing shared* and grows; a symbol is available to the whole project from the
+day it is made. So the first time you share one, the rule flips: from then on a
+folder is offered the symbols declared on it and on the folders above it, and
+nowhere else gets them. The status line says so at that moment, because a picker
+that quietly loses most of its contents is a bad way to find out.
+
+Take the last symbol declaration back and the project returns to project-wide —
+not to *scoped to nothing*, which would empty every picker.
+
+**It narrows what you are offered, never what is already drawn.** A drawing that
+already places a symbol keeps drawing it after you move it into a folder that
+does not declare it. Scoping is the picker's business; a placement resolves by
+its own id and always will.
+
+Global symbols — the ones in your own library, marked ◈ — are never narrowed.
+They are yours in every project, and placing one copies it into the project,
+where it can then be declared like anything else.
+
+A declaration whose thing was deleted still appears, showing its id instead of a
+name. That is deliberate: otherwise a palette quietly missing from a picker has
+no visible cause and nothing to clear.
+
 #### References a document draws against
 
 A **reference** is something you draw against, declared on a scope the same way
@@ -145,10 +198,10 @@ a palette is — so it reaches everything under it, at any depth. Three kinds:
 | **A document** | An ordinary drawing used as reference — one big environment layout, a style guide, a colour key. Not squeezed into a sheet, because it is not that shape. |
 | **An image** | A photo or a scan, brought in. |
 
-Put a sheet on a character's folder and every drawing under it can reach it. Put
-a reference on the project, or **publish** one from wherever it lives, and
-everything can — which is what an environment layout that both backgrounds and
-characters work from actually needs.
+Put a sheet on a character's folder and every drawing under it can reach it. Use
+a drawing as reference **for the whole project**, or publish one later from
+**Reach**, and everything can — which is what an environment layout that both
+backgrounds and characters work from actually needs.
 
 The panel is called **Reference sheets** rather than Character sheets, because
 nothing about it was ever specific to characters.
@@ -166,10 +219,36 @@ settings, **and it says where one file ends**.
 | **One file per document** | A file each — what you get before you declare anything |
 
 So declaring on *Knight* makes the knight one sheet; declaring instead on
-*Knight ▸ Locomotion* makes locomotion its own. The status line says which, and
-the export confirmation counts it — *"2 files from 47 documents, 3 held back by
-status"* — because a number tells you whether you picked the right folder in a
-way that *are you sure?* cannot.
+*Knight ▸ Locomotion* makes locomotion its own. The status line says which.
+
+**To run it**, right-click the folder and pick **Export this folder…**. It counts
+first — *"2 files from 47 documents, 3 held back by status"* — and asks, before
+it opens a folder picker and before it writes anything. A number tells you
+whether you picked the right folder in a way that *are you sure?* cannot, and it
+is worked out without reading a single drawing, so asking is cheap even when the
+answer is no.
+
+**It also says when what it is about to rebuild has drifted.** If a folder was
+exported and its drawings have changed since, the same sentence adds *"1 artifact
+moved on since it was last built (2 documents changed)"*. That is the same
+question one moment earlier — is this worth exporting — so it goes where you are
+already reading a number rather than on a badge somewhere else.
+
+Each artifact is written independently: one that fails names itself in the
+status line and the rest still land. A drawing that has gone missing from disk is
+named too rather than stopping the run.
+
+Two targets cannot hold several documents, and say so instead of quietly
+exporting the first: a **PNG sequence** is one animation's frames numbered into a
+folder, with nothing to say where one ended, and a **GameMaker sprite** is one
+animation with one origin and one image speed. Sheets, Unity, Godot and Unreal
+all take a folder's worth — one file, one clip per document, named after the
+document.
+
+**Test export** is next to it, on a drawing rather than a folder: that one
+animation, written to `test-exports/` beside the project. It ignores grouping and
+the status filter, and it can never overwrite a deliverable — so looking at one
+cycle cannot break the build.
 
 A preset can also be told which **statuses** are allowed out, so work in progress
 stays out of a shipped sheet, and which status **rebuilds** it — mark an
