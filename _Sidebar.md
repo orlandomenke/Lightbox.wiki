@@ -33,6 +33,7 @@
   - [[Pillar 3 — reusable assets, as live symbols|Design-symbols]]
   - [[What a template is|Design-templates]]
   - [[Transform tool design (M14)|Design-transform]]
+  - [[Migrating to the designed UI|Design-ui-system]]
   - [[The smudge/blur family, and aligning brush settings with Photoshop|Design-brush-family]]
 
 ---
