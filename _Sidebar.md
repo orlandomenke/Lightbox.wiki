@@ -34,6 +34,7 @@
   - [[What a template is|Design-templates]]
   - [[Transform tool design (M14)|Design-transform]]
   - [[Migrating to the designed UI|Design-ui-system]]
+  - [[Vector tooling: making the lines you already drew editable|Design-vector-tooling]]
   - [[The smudge/blur family, and aligning brush settings with Photoshop|Design-brush-family]]
 
 ---
