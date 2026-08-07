@@ -14,6 +14,7 @@
   - [[Keyboard, performance and what is planned|Manual-13-keyboard-performance-and-what-is-planned]]
 
 ### Design notes
+  - [[Making the AI trustworthy|Design-ai-correctness]]
   - [[What an AI request actually costs|Design-ai-payload]]
   - [[Brush tips — a generated library, not a live calculation|Design-brush-tips]]
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
@@ -24,6 +25,7 @@
   - [[Performance: the ratchet and the map|Design-performance]]
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
   - [[A project as a game's asset set|Design-project-assets]]
+  - [[One hierarchy: folders scope everything|Design-project-scoping]]
   - [[Scoped resources — palettes, references and everything else shared|Design-scoped-resources]]
   - [[Design: pose-assisted frame-by-frame animation (rigid bones + AI gap filling)|Design-skeleton]]
   - [[Reading the subject before drawing on it|Design-subject-reading]]
