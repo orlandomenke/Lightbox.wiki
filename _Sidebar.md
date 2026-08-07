@@ -28,6 +28,7 @@
   - [[One hierarchy: folders scope everything|Design-project-scoping]]
   - [[Scoped resources — palettes, references and everything else shared|Design-scoped-resources]]
   - [[Design: pose-assisted frame-by-frame animation (rigid bones + AI gap filling)|Design-skeleton]]
+  - [[The project window: what you do between drawings|Design-studio-dashboard]]
   - [[Reading the subject before drawing on it|Design-subject-reading]]
   - [[Pillar 3 — reusable assets, as live symbols|Design-symbols]]
   - [[What a template is|Design-templates]]
