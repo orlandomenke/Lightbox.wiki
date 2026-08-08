@@ -27,6 +27,7 @@
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
   - [[A project as a game's asset set|Design-project-assets]]
   - [[One hierarchy: folders scope everything|Design-project-scoping]]
+  - [[The raster checkpoint: making a painting cheap to reopen|Design-raster-checkpoint]]
   - [[Scoped resources — palettes, references and everything else shared|Design-scoped-resources]]
   - [[Design: pose-assisted frame-by-frame animation (rigid bones + AI gap filling)|Design-skeleton]]
   - [[The project window: what you do between drawings|Design-studio-dashboard]]
