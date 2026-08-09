@@ -20,6 +20,7 @@
   - [[Brush tips — a generated library, not a live calculation|Design-brush-tips]]
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
+  - [[Compositing on the GPU|Design-gpu-compositing]]
   - [[The infinite canvas: what it costs today, and what has to change first|Design-infinite-canvas]]
   - [[Decomposing MainViewModel: which pieces come out, and in what order|Design-mainviewmodel-decomposition]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
