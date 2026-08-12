@@ -14,6 +14,7 @@
   - [[Keyboard, performance and what is planned|Manual-13-keyboard-performance-and-what-is-planned]]
 
 ### Design notes
+  - [[A simplified 3D space to draw in: planes, parallax first, orbit second|Design-3d-space]]
   - [[Brush performance beyond 4k: what the GPU can and cannot buy us|Design-4k-playback-and-8k]]
   - [[Making the AI trustworthy|Design-ai-correctness]]
   - [[What an AI request actually costs|Design-ai-payload]]
@@ -21,7 +22,6 @@
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
   - [[Compositing on the GPU|Design-gpu-compositing]]
-  - [[The infinite canvas: what it costs today, and what has to change first|Design-infinite-canvas]]
   - [[Decomposing MainViewModel: which pieces come out, and in what order|Design-mainviewmodel-decomposition]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
   - [[Performance: the ratchet and the map|Design-performance]]
