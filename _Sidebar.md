@@ -20,6 +20,7 @@
   - [[What an AI request actually costs|Design-ai-payload]]
   - [[Brush tips — a generated library, not a live calculation|Design-brush-tips]]
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
+  - [[DESIGN: Effects|Design-effects]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
   - [[Compositing on the GPU|Design-gpu-compositing]]
   - [[Decomposing MainViewModel: which pieces come out, and in what order|Design-mainviewmodel-decomposition]]
