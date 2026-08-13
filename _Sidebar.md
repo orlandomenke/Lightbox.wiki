@@ -23,7 +23,7 @@
   - [[DESIGN: Effects|Design-effects]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
   - [[Compositing on the GPU|Design-gpu-compositing]]
-  - [[Decomposing MainViewModel: which pieces come out, and in what order|Design-mainviewmodel-decomposition]]
+  - [[Decomposing the two big files: which pieces come out, and with which tool|Design-mainviewmodel-decomposition]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
   - [[Performance: the ratchet and the map|Design-performance]]
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
