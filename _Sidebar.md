@@ -18,6 +18,7 @@
   - [[Brush performance beyond 4k: what the GPU can and cannot buy us|Design-4k-playback-and-8k]]
   - [[Making the AI trustworthy|Design-ai-correctness]]
   - [[What an AI request actually costs|Design-ai-payload]]
+  - [[Bones and spline deformers for 2D — design|Design-bones]]
   - [[Brush tips — a generated library, not a live calculation|Design-brush-tips]]
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
   - [[DESIGN: Effects|Design-effects]]
