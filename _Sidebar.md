@@ -23,6 +23,7 @@
   - [[Brush tips — a generated library, not a live calculation|Design-brush-tips]]
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
   - [[DESIGN: Effects|Design-effects]]
+  - [[DESIGN: Fluid effects — fire, smoke and water as drawn line and fill|Design-fluid-effects]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
   - [[Compositing on the GPU|Design-gpu-compositing]]
   - [[Decomposing the two big files: which pieces come out, and with which tool|Design-mainviewmodel-decomposition]]
