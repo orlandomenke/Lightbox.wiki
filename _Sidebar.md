@@ -13,6 +13,7 @@
   - [[AI assistance|Manual-12-ai-assistance]]
   - [[Keyboard, performance and what is planned|Manual-13-keyboard-performance-and-what-is-planned]]
   - [[Bones and rigging|Manual-14-bones-and-rigging]]
+  - [[Effects — fire, smoke and water|Manual-15-effects-fire-smoke-and-water]]
 
 ### Design notes
   - [[A simplified 3D space to draw in: planes, parallax first, orbit second|Design-3d-space]]
