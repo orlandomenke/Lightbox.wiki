@@ -18,6 +18,7 @@
 ### Design notes
   - [[A simplified 3D space to draw in: planes, parallax first, orbit second|Design-3d-space]]
   - [[Brush performance beyond 4k: what the GPU can and cannot buy us|Design-4k-playback-and-8k]]
+  - [[The add-on boundary|Design-addon-boundary]]
   - [[Making the AI trustworthy|Design-ai-correctness]]
   - [[What an AI request actually costs|Design-ai-payload]]
   - [[Bones and spline deformers for 2D — design|Design-bones]]
