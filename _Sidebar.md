@@ -42,6 +42,7 @@
   - [[Reading the subject before drawing on it|Design-subject-reading]]
   - [[Pillar 3 — reusable assets, as live symbols|Design-symbols]]
   - [[What a template is|Design-templates]]
+  - [[Text, and where fonts sit|Design-text]]
   - [[The tiled compositor, and getting it off the CPU|Design-tiled-compositor]]
   - [[Transform tool design (M14)|Design-transform]]
   - [[Migrating to the designed UI|Design-ui-system]]
