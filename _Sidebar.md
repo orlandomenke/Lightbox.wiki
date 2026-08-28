@@ -45,6 +45,7 @@
   - [[Text, and where fonts sit|Design-text]]
   - [[The tiled compositor, and getting it off the CPU|Design-tiled-compositor]]
   - [[Transform tool design (M14)|Design-transform]]
+  - [[Why a brush stamps twice, and when it does not|Design-two-stage-brush]]
   - [[Migrating to the designed UI|Design-ui-system]]
   - [[Vector tooling: making the lines you already drew editable|Design-vector-tooling]]
   - [[The smudge/blur family, and aligning brush settings with Photoshop|Design-brush-family]]
