@@ -40,6 +40,7 @@
   - [[Design: pose-assisted frame-by-frame animation (rigid bones + AI gap filling)|Design-skeleton]]
   - [[The project window: what you do between drawings|Design-studio-dashboard]]
   - [[Reading the subject before drawing on it|Design-subject-reading]]
+  - [[The ceiling of a swept soft mark (B349)|Design-swept-ceiling]]
   - [[Q171 — a symbol owns a layer stack|Design-symbol-layers]]
   - [[Pillar 3 — reusable assets, as live symbols|Design-symbols]]
   - [[What a template is|Design-templates]]
