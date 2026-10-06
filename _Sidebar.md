@@ -37,6 +37,7 @@
   - [[One hierarchy: folders scope everything|Design-project-scoping]]
   - [[The raster checkpoint: making a painting cheap to reopen|Design-raster-checkpoint]]
   - [[Scoped resources — palettes, references and everything else shared|Design-scoped-resources]]
+  - [[Sensitive topics, and the three-track flow|Design-sensitive-topics]]
   - [[Design: pose-assisted frame-by-frame animation (rigid bones + AI gap filling)|Design-skeleton]]
   - [[The project window: what you do between drawings|Design-studio-dashboard]]
   - [[Reading the subject before drawing on it|Design-subject-reading]]
