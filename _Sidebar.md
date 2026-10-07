@@ -47,6 +47,7 @@
   - [[What a template is|Design-templates]]
   - [[Text, and where fonts sit|Design-text]]
   - [[The tiled compositor, and getting it off the CPU|Design-tiled-compositor]]
+  - [[Design tokens|Design-tokens]]
   - [[Transform tool design (M14)|Design-transform]]
   - [[Why a brush stamps twice, and when it does not|Design-two-stage-brush]]
   - [[Migrating to the designed UI|Design-ui-system]]
