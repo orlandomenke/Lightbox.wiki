@@ -32,6 +32,7 @@
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
   - [[Pen dynamics: tilt and speed|Design-pen-dynamics]]
   - [[Performance: the ratchet and the map|Design-performance]]
+  - [[Playback's first loop|Design-playback-first-loop]]
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
   - [[A project as a game's asset set|Design-project-assets]]
   - [[One hierarchy: folders scope everything|Design-project-scoping]]
