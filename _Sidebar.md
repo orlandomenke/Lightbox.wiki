@@ -29,6 +29,7 @@
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
   - [[Compositing on the GPU|Design-gpu-compositing]]
   - [[Decomposing the two big files: which pieces come out, and with which tool|Design-mainviewmodel-decomposition]]
+  - [[One memory limit for pictures|Design-memory-for-pictures]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
   - [[Pen dynamics: tilt and speed|Design-pen-dynamics]]
   - [[Performance: the ratchet and the map|Design-performance]]
