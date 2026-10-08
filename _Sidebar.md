@@ -31,6 +31,7 @@
   - [[Decomposing the two big files: which pieces come out, and with which tool|Design-mainviewmodel-decomposition]]
   - [[One memory limit for pictures|Design-memory-for-pictures]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
+  - [[One picture cache: the paused canvas on tiles|Design-one-picture-cache]]
   - [[Pen dynamics: tilt and speed|Design-pen-dynamics]]
   - [[Performance: the ratchet and the map|Design-performance]]
   - [[Playback's first loop|Design-playback-first-loop]]
