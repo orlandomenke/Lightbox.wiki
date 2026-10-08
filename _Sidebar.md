@@ -53,6 +53,7 @@
   - [[Transform tool design (M14)|Design-transform]]
   - [[Why a brush stamps twice, and when it does not|Design-two-stage-brush]]
   - [[Migrating to the designed UI|Design-ui-system]]
+  - [[Undo stores only what changed|Design-undo-shares-unchanged]]
   - [[Vector tooling: making the lines you already drew editable|Design-vector-tooling]]
   - [[The smudge/blur family, and aligning brush settings with Photoshop|Design-brush-family]]
 
