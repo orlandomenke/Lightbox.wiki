@@ -24,6 +24,7 @@
   - [[Bones and spline deformers for 2D — design|Design-bones]]
   - [[Brush tips — a generated library, not a live calculation|Design-brush-tips]]
   - [[Cloud and SaaS: what the architecture already fits, and what it does not|Design-cloud-readiness]]
+  - [[Colour mixing — paint that picks up what it is laid on|Design-colour-mixing]]
   - [[DESIGN: Effects|Design-effects]]
   - [[DESIGN: Fluid effects — fire, smoke and water as drawn line and fill|Design-fluid-effects]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
