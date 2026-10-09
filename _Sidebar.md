@@ -34,6 +34,7 @@
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
   - [[One picture cache: the paused canvas on tiles|Design-one-picture-cache]]
   - [[Pen dynamics: tilt and speed|Design-pen-dynamics]]
+  - [[A pencil is graphite on the paper's tooth|Design-pencil-tooth]]
   - [[Performance: the ratchet and the map|Design-performance]]
   - [[Playback's first loop|Design-playback-first-loop]]
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
