@@ -40,6 +40,7 @@
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
   - [[A project as a game's asset set|Design-project-assets]]
   - [[One hierarchy: folders scope everything|Design-project-scoping]]
+  - [[Puppet pins — design and plan|Design-puppet-pins]]
   - [[The raster checkpoint: making a painting cheap to reopen|Design-raster-checkpoint]]
   - [[Scoped resources — palettes, references and everything else shared|Design-scoped-resources]]
   - [[Sensitive topics, and the three-track flow|Design-sensitive-topics]]
