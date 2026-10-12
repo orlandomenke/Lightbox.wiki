@@ -33,6 +33,7 @@
   - [[One memory limit for pictures|Design-memory-for-pictures]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
   - [[One picture cache: the paused canvas on tiles|Design-one-picture-cache]]
+  - [[The paint path: one mark, made once, under the pen|Design-paint-path]]
   - [[Pen dynamics: tilt and speed|Design-pen-dynamics]]
   - [[A pencil is graphite on the paper's tooth|Design-pencil-tooth]]
   - [[Performance: the ratchet and the map|Design-performance]]
