@@ -39,6 +39,7 @@
   - [[Performance: the ratchet and the map|Design-performance]]
   - [[Playback's first loop|Design-playback-first-loop]]
   - [[Pressure curves — a shape, not an exponent|Design-pressure-curves]]
+  - [[Importing Procreate brushes|Design-procreate-import]]
   - [[A project as a game's asset set|Design-project-assets]]
   - [[One hierarchy: folders scope everything|Design-project-scoping]]
   - [[Puppet pins — design and plan|Design-puppet-pins]]
