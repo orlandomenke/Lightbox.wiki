@@ -61,6 +61,7 @@
   - [[Why a brush stamps twice, and when it does not|Design-two-stage-brush]]
   - [[Migrating to the designed UI|Design-ui-system]]
   - [[Undo stores only what changed|Design-undo-shares-unchanged]]
+  - [[Linking a Unity project — open a game's clips, redraw them, write them back|Design-unity-link]]
   - [[Vector tooling: making the lines you already drew editable|Design-vector-tooling]]
   - [[The smudge/blur family, and aligning brush settings with Photoshop|Design-brush-family]]
 
