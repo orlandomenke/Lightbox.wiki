@@ -29,6 +29,7 @@
   - [[DESIGN: Fluid effects — fire, smoke and water as drawn line and fill|Design-fluid-effects]]
   - [[Fluid and viscous media — notes for the next brush-engine pass|Design-fluid-media]]
   - [[Compositing on the GPU|Design-gpu-compositing]]
+  - [[Opening Krita files|Design-kra-import]]
   - [[Decomposing the two big files: which pieces come out, and with which tool|Design-mainviewmodel-decomposition]]
   - [[One memory limit for pictures|Design-memory-for-pictures]]
   - [[.NET 10: what is safe, what is unverified, and what it narrows|Design-net10-upgrade]]
